@@ -28,3 +28,5 @@ When the player hits the gem (same coordinates),
 * the gems coordinates will be sent outside scoring range (otherwise the picture disappear, but the coordinates stays increasing the score each time the player hits the spot until the new gem appears)
 * the creation of a new gem is authorized (_Update_ = true)
 * the drawing is stopped (_init_ = false)
+
+The class is loaded via the creation of the object **gem**
