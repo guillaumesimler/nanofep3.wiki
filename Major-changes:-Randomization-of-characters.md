@@ -1,5 +1,3 @@
-# Major changes
-
 ## Randomization of the character and gem
 
 The character is no longer automatically displayed as boy (char-boy.png), but as one of the 5 possible characters. 
