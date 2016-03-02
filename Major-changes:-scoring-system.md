@@ -8,3 +8,6 @@ The score will:
 This is driven by one variable (_player.score_) and two functions (_checkCollision()_ and _increaseScore()_).
 * _checkCollission()_ manages the hits (gem or bucks)
 * _increaseScore()_ manages (i) the small increase of the score as well as (ii) its display (red for negative scores, green for positive ones)
+
+**Update 2016 03 02**
+As the score is an attribute of the sole player, the function can be encapsulated as a part of the object (simplifying its use)
